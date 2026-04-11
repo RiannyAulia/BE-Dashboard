@@ -1,9 +1,6 @@
-flask==3.0.0
-flask-cors==4.0.0
+Django==5.2.7
 pymongo==4.6.1
 python-dotenv==1.0.1
-
-# Semantic similarity (pretrained language model)
 sentence-transformers==2.6.1
 torch>=2.0.0
 pytz
